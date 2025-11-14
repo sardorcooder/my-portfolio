@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: #111;
+    color: #fff;
+    line-height: 1.6;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+  header {
+    background: #1a1644;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .fade-in {
+    animation: fadeIn 2s ease-in-out forwards;
+    opacity: 0;
+  }
+  
+  
+  .about, .projects {
+    background-color: #1c1c1c;
+    padding: 60px 0;
+  }
+  .imgs {
+    border-radius: 190px;
+    width: 500px ;
+    
+  }
+  h2 {
+    margin-bottom: 20px;
+    color: #00ffd5;
+  }
+  
+  .project-card {
+    background: #292929;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    position: relative;
+    box-shadow: 0 0 15px rgba(0, 255, 213, 0.3);
+    opacity: 0;
+    transform: translateX(-60px);
+    animation: slideIn 2s  forwards infinite alternate;
+  }
+
+  .project-card:nth-child(2) {
+    animation-delay: 2s;
+  }
+  .project-card:nth-child(3) {
+    animation-delay: 2s;
+  }
+  
+  footer {
+    background: #000;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+  }
+  .typewriter h1 {
+    overflow: hidden; 
+    border-right: .15em solid orange; 
+    white-space: nowrap; 
+    margin: 0 auto; 
+    letter-spacing: .15em;
+    animation: 
+    typing 3.5s steps(40, end, alternate 2) ,
+    blink-caret .75s  infinite;
+  }
+.typewriter {
+  max-width: fit-content;
+  margin: 0 auto;
+}
+
+.typewriter h1 {
+  color: #fff;
+    font-family: monospace;
+    overflow: hidden; 
+    border-right: .15em solid orange; 
+    white-space: nowrap; 
+    margin: 0 auto;   
+    letter-spacing: .15em;
+    animation: 
+    typing 3.5s steps(30, end),
+      blink-caret .5s step-end infinite alternate;
+    }
+    
+    .menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.menu-btn span {
+  font-size: 24px;
+  color: white;
+  transition: 0.3s;
+}
+
+.menu-btn .close {
+  display: none;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 250px;
+  height: 100%;
+  background: #fff;
+  box-shadow: 5px 0 15px rgba(0,0,0,0.2);
+  padding: 60px 20px 20px;
+  transition: left 0.4s ease;
+  z-index: 1000;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  margin: 8px 0;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.sidebar a:hover {
+  background: #e0c3fc;
+  color: #000;
+}
+
+/* When checked - show sidebar */
+#toggle-menu:checked ~ .sidebar {
+  left: 0;
+}
+
+/* When checked - switch icon */
+#toggle-menu:checked + .menu-btn .open {
+  display: none;
+}
+
+#toggle-menu:checked + .menu-btn .close {
+  display: block;
+}
+/* Marquee (scroll text) style */
+.marquee {
+  /* position: fixed; */
+  bottom: 20px;
+  width: 100%;
+  overflow: hidden;
+  background-color:#1a1644;
+  white-space: nowrap;
+}
+
+.marquee span {
+  display: inline-block;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  padding-left: 100%;
+  animation: scrollText 10s linear infinite;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(0%);
+    color: #00ffd5;
+  }
+  100% {
+    transform: translateX(-100%);
+    color: white;
+  }
+}
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+from, to { border-color: transparent }
+50% { border-color: orange; }
+}
+
+@keyframes typing {
+from { width: 0 }
+to { width: 100% }
+}
+
+@keyframes blink-caret {
+from, to { border-color: transparent }
+50% { border-color: orange }
+}
+@keyframes slideIn {
+to {
+  opacity: 1;
+}
+}
+@keyframes fadeIn {
+to {
+  opacity: 1;
+}
+}
+
+@keyframes typing {
+from { width: 0 }
+to { width: 100% }
+}
+
+@keyframes blink-caret {
+50% { border-color: transparent }
+}
+
+
+.background {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  animation: gradientShift 20s infinite alternate;
+  background: linear-gradient(-45deg, #1e3c72, #2a5298, #ff6f61, #00c9ff);
+  background-size: 400% 400%;
+  transition: background 1s ease-in-out;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: #fff;
+}
+
+.content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding: 25px;
+  }
+
+  .content h1 {
+    font-size: 1.8rem;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
+}
